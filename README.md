@@ -2,9 +2,9 @@
 
 Local media library manager, private network streaming hub, and player launcher with automated metadata, artwork, and an Android Companion app.
 
-[![Desktop Release](https://img.shields.io/badge/Desktop-v1.9.6-blueviolet.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.6)
+[![Desktop Release](https://img.shields.io/badge/Desktop-v1.9.7-blueviolet.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.7)
 [![Android Companion](https://img.shields.io/badge/Android-v0.2.0--beta.2-blueviolet.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.2.0-beta.2)
-[![Windows](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-blue.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.6)
+[![Windows](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-blue.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.7)
 [![Android](https://img.shields.io/badge/Platform-Android%208.0%2B%20ARM64-green.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.2.0-beta.2)
 
 ---
@@ -21,12 +21,12 @@ Get the latest installers from the [Releases page](https://github.com/Adam-410/m
 
 | Platform | Version | Download | Release Notes |
 | --- | --- | --- | --- |
-| **Windows Desktop (64-bit)** | `v1.9.6` | [`media-launcher_1.9.6_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.6/media-launcher_1.9.6_x64-setup.exe) | [v1.9.6 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.6) |
+| **Windows Desktop (64-bit)** | `v1.9.7` | [`media-launcher_1.9.7_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.7/media-launcher_1.9.7_x64-setup.exe) | [v1.9.7 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.7) |
 | **Android Companion (Beta, ARM64)** | `v0.2.0-beta.2` | [`media-launcher_0.2.0-beta.2_arm64.apk`](https://github.com/Adam-410/media-launcher-releases/releases/download/android-v0.2.0-beta.2/media-launcher_0.2.0-beta.2_arm64.apk) | [android-v0.2.0-beta.2 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.2.0-beta.2) |
 
 ### Windows Desktop Setup
 
-1. Download [`media-launcher_1.9.6_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.6/media-launcher_1.9.6_x64-setup.exe) and run the installer.
+1. Download [`media-launcher_1.9.7_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.7/media-launcher_1.9.7_x64-setup.exe) and run the installer.
 2. Launch **Media Launcher** and add your movie, series, or anime folders in **Settings → Library**.
 3. Wait for the initial scan and metadata match to finish, then click any title to view details or start watching.
 
@@ -101,8 +101,8 @@ Get the latest installers from the [Releases page](https://github.com/Adam-410/m
 
 - **In-app update checks**: Check for updates manually or automatically on launch in **Settings → Application updates** on both Windows and Android.
 - **Stable & Beta channels**: Stay on **Stable** releases or opt into **Beta** pre-releases at any time.
-- **Signed & resumable downloads**: Every Windows installer, patch, and Android APK is verified against its Minisign cryptographic signature (`.sig`) before installation. Downloads support resuming if interrupted.
-- **Safe installs**: On Windows, **Stop all processes & install** cleanly closes active playback, scans, and hosting before updating silently in place. On Android, the app guides you through enabling **Install unknown apps** if needed before launching the verified APK installer.
+- **Signed & resumable downloads**: Every Windows installer, section update, patch, and Android APK is verified against its Minisign cryptographic signature (`.sig`) before installation. Downloads support resuming if interrupted, reuse unchanged sections when possible, and prompt cleanly for the full installer on major compatibility updates.
+- **Safe installs & startup recovery**: On Windows, **Stop all processes & install** cleanly closes active playback, scans, and hosting before updating silently in place, while **Settings → Application updates** shows what changed since your previous version. If stored data cannot be loaded or was saved by a newer version, Media Launcher opens in read-only recovery mode without altering existing files. On Android, the app guides you through enabling **Install unknown apps** if needed before launching the verified APK installer.
 
 ## Privacy & Security
 
