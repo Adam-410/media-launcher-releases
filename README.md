@@ -2,10 +2,10 @@
 
 Local media library manager, private network streaming hub, and player launcher with automated metadata, artwork, and an Android Companion app.
 
-[![Desktop Release](https://img.shields.io/badge/Desktop-v1.9.8--beta.1-blueviolet.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.8-beta.1)
-[![Android Companion](https://img.shields.io/badge/Android-v0.2.0--beta.3-blueviolet.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.2.0-beta.3)
-[![Windows](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-blue.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.8-beta.1)
-[![Android](https://img.shields.io/badge/Platform-Android%208.0%2B%20ARM64-green.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.2.0-beta.3)
+[![Desktop Release](https://img.shields.io/badge/Desktop-v1.9.8--beta.2-blueviolet.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.8-beta.2)
+[![Android Companion](https://img.shields.io/badge/Android-v0.2.0-green.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.2.0)
+[![Windows](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-blue.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.8-beta.2)
+[![Android](https://img.shields.io/badge/Platform-Android%208.0%2B%20ARM64-green.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.2.0)
 
 ---
 
@@ -22,18 +22,18 @@ Get the latest installers from the [Releases page](https://github.com/Adam-410/m
 | Platform | Version | Download | Release Notes |
 | --- | --- | --- | --- |
 | **Windows Desktop (64-bit, Stable)** | `v1.9.7` | [`media-launcher_1.9.7_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.7/media-launcher_1.9.7_x64-setup.exe) | [v1.9.7 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.7) |
-| **Windows Desktop (Beta, 64-bit)** | `v1.9.8-beta.1` | [`media-launcher_1.9.8-beta.1_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.8-beta.1/media-launcher_1.9.8-beta.1_x64-setup.exe) | [v1.9.8-beta.1 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.8-beta.1) |
-| **Android Companion (Beta, ARM64)** | `v0.2.0-beta.3` | [`media-launcher_0.2.0-beta.3_arm64.apk`](https://github.com/Adam-410/media-launcher-releases/releases/download/android-v0.2.0-beta.3/media-launcher_0.2.0-beta.3_arm64.apk) | [android-v0.2.0-beta.3 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.2.0-beta.3) |
+| **Windows Desktop (Beta, 64-bit)** | `v1.9.8-beta.2` | [`media-launcher_1.9.8-beta.2_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.8-beta.2/media-launcher_1.9.8-beta.2_x64-setup.exe) | [v1.9.8-beta.2 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.8-beta.2) |
+| **Android Companion (Stable, ARM64)** | `v0.2.0` | [`media-launcher_0.2.0_arm64.apk`](https://github.com/Adam-410/media-launcher-releases/releases/download/android-v0.2.0/media-launcher_0.2.0_arm64.apk) | [android-v0.2.0 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.2.0) |
 
 ### Windows Desktop Setup
 
-1. Download [`media-launcher_1.9.8-beta.1_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.8-beta.1/media-launcher_1.9.8-beta.1_x64-setup.exe) (or [`v1.9.7`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.7/media-launcher_1.9.7_x64-setup.exe) for the latest stable build) and run the installer.
+1. Download [`media-launcher_1.9.8-beta.2_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.8-beta.2/media-launcher_1.9.8-beta.2_x64-setup.exe) (or [`v1.9.7`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.7/media-launcher_1.9.7_x64-setup.exe) for the latest stable build) and run the installer.
 2. Launch **Media Launcher** and add your movie, series, or anime folders in **Settings → Library**.
 3. Wait for the initial scan and metadata match to finish, then click any title to view details or start watching.
 
 ### Android Companion Setup & Pairing
 
-1. Download [`media-launcher_0.2.0-beta.3_arm64.apk`](https://github.com/Adam-410/media-launcher-releases/releases/download/android-v0.2.0-beta.3/media-launcher_0.2.0-beta.3_arm64.apk) on your Android 8.0+ (ARM64) phone or tablet and install it (allow **Install unknown apps** when prompted).
+1. Download [`media-launcher_0.2.0_arm64.apk`](https://github.com/Adam-410/media-launcher-releases/releases/download/android-v0.2.0/media-launcher_0.2.0_arm64.apk) on your Android 8.0+ (ARM64) phone or tablet and install it (allow **Install unknown apps** when prompted).
 2. On your Windows PC, open **Settings → Sharing** and turn on library hosting.
 3. On Android, tap **Scan QR code** to scan the pairing code shown on your PC—or pick your PC from nearby hosts and enter the temporary 6-digit PIN.
 
@@ -50,10 +50,10 @@ Get the latest installers from the [Releases page](https://github.com/Adam-410/m
 
 ### Android Mobile Companion & Remote Control
 
-- **Safe, read-only companion (Beta)**: Browse and stream your desktop library from your phone or tablet with zero risk of accidentally editing metadata or altering files on your PC.
+- **Safe, read-only companion**: Browse and stream your desktop library from your phone or tablet with zero risk of accidentally editing metadata or altering files on your PC.
 - **Two modes in one app**: Switch anytime between **Streaming Mode** (watch directly on your Android screen) and **Remote Mode** (pick which player opens on your Host PC from **Settings → Playback** or the **Remote** tab and control playback from the couch).
 - **Per-device access controls**: Choose whether each paired device can **Allow streaming**, **Allow remote control**, or both in **Settings → Host Connection**—changes take effect immediately.
-- **Built-in mobile player**: Hardware-accelerated playback with touch gestures, timeline scrubbing, audio and subtitle track selection (including custom fonts for anime subtitles and explicit **Off** preference), live subtitle sync offset (`±5000ms`), and a live reconnect countdown banner if Wi-Fi drops briefly.
+- **Built-in mobile player**: Hardware-accelerated playback with side vertical swipe gestures for volume and brightness, incremental ±5s double-tap seeking, timeline scrubbing, audio and subtitle track selection (including custom fonts for anime subtitles and explicit **Off** preference), live subtitle sync offset (`±5000ms`), and a live reconnect countdown banner if Wi-Fi drops briefly.
 
 ### Local Network Sharing & Streaming
 
