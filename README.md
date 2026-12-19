@@ -2,10 +2,10 @@
 
 Local media library manager, private network streaming hub, and player launcher with automated metadata, artwork, and an Android Companion app.
 
-[![Desktop Release](https://img.shields.io/badge/Desktop-v1.9.8--beta.3-blueviolet.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.8-beta.3)
-[![Android Companion](https://img.shields.io/badge/Android-v0.2.1-green.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.2.1)
-[![Windows](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-blue.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.8-beta.3)
-[![Android](https://img.shields.io/badge/Platform-Android%208.0%2B%20ARM64-green.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.2.1)
+[![Desktop Release](https://img.shields.io/badge/Desktop-v1.9.8--beta.5-blueviolet.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.8-beta.5)
+[![Android Companion](https://img.shields.io/badge/Android-v0.2.4-green.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.2.4)
+[![Windows](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-blue.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.8-beta.5)
+[![Android](https://img.shields.io/badge/Platform-Android%208.0%2B%20ARM64-green.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.2.4)
 
 ---
 
@@ -22,18 +22,18 @@ Get the latest installers from the [Releases page](https://github.com/Adam-410/m
 | Platform | Version | Download | Release Notes |
 | --- | --- | --- | --- |
 | **Windows Desktop (64-bit, Stable)** | `v1.9.7` | [`media-launcher_1.9.7_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.7/media-launcher_1.9.7_x64-setup.exe) | [v1.9.7 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.7) |
-| **Windows Desktop (Beta, 64-bit)** | `v1.9.8-beta.3` | [`media-launcher_1.9.8-beta.3_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.8-beta.3/media-launcher_1.9.8-beta.3_x64-setup.exe) | [v1.9.8-beta.3 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.8-beta.3) |
-| **Android Companion (Stable, ARM64)** | `v0.2.1` | [`media-launcher_0.2.1_arm64.apk`](https://github.com/Adam-410/media-launcher-releases/releases/download/android-v0.2.1/media-launcher_0.2.1_arm64.apk) | [android-v0.2.1 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.2.1) |
+| **Windows Desktop (Beta, 64-bit)** | `v1.9.8-beta.5` | [`media-launcher_1.9.8-beta.5_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.8-beta.5/media-launcher_1.9.8-beta.5_x64-setup.exe) | [v1.9.8-beta.5 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.8-beta.5) |
+| **Android Companion (Stable, ARM64)** | `v0.2.4` | [`media-launcher_0.2.4_arm64.apk`](https://github.com/Adam-410/media-launcher-releases/releases/download/android-v0.2.4/media-launcher_0.2.4_arm64.apk) | [android-v0.2.4 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.2.4) |
 
 ### Windows Desktop Setup
 
-1. Download [`media-launcher_1.9.8-beta.3_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.8-beta.3/media-launcher_1.9.8-beta.3_x64-setup.exe) (or [`v1.9.7`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.7/media-launcher_1.9.7_x64-setup.exe) for the latest stable build) and run the installer.
+1. Download [`media-launcher_1.9.8-beta.5_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.8-beta.5/media-launcher_1.9.8-beta.5_x64-setup.exe) (or [`v1.9.7`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.7/media-launcher_1.9.7_x64-setup.exe) for the latest stable build) and run the installer.
 2. Launch **Media Launcher** and add your movie, series, or anime folders in **Settings → Library**.
 3. Wait for the initial scan and metadata match to finish, then click any title to view details or start watching.
 
 ### Android Companion Setup & Pairing
 
-1. Download [`media-launcher_0.2.1_arm64.apk`](https://github.com/Adam-410/media-launcher-releases/releases/download/android-v0.2.1/media-launcher_0.2.1_arm64.apk) on your Android 8.0+ (ARM64) phone or tablet and install it (allow **Install unknown apps** when prompted).
+1. Download [`media-launcher_0.2.4_arm64.apk`](https://github.com/Adam-410/media-launcher-releases/releases/download/android-v0.2.4/media-launcher_0.2.4_arm64.apk) on your Android 8.0+ (ARM64) phone or tablet and install it (allow **Install unknown apps** when prompted).
 2. On your Windows PC, open **Settings → Sharing** and turn on library hosting.
 3. On Android, tap **Scan QR code** to scan the **Pair with QR code** display on your PC—or pick an unpaired PC from nearby hosts and enter the temporary 6-digit numeric code.
 
