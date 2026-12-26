@@ -2,9 +2,10 @@
 
 Local media library manager, private network streaming hub, and player launcher with automated metadata, artwork, and an Android Companion app.
 
-[![Desktop Release](https://img.shields.io/badge/Desktop-v1.9.8--beta.5-blueviolet.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.8-beta.5)
+[![Desktop Release](https://img.shields.io/badge/Desktop-v1.9.8--beta.8-blueviolet.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.8-beta.8)
 [![Android Companion](https://img.shields.io/badge/Android-v0.2.4-green.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.2.4)
-[![Windows](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-blue.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.8-beta.5)
+[![Android Beta](https://img.shields.io/badge/Android%20Beta-v0.2.6--beta.2-blueviolet.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.2.6-beta.2)
+[![Windows](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-blue.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.8-beta.8)
 [![Android](https://img.shields.io/badge/Platform-Android%208.0%2B%20ARM64-green.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.2.4)
 
 ---
@@ -22,12 +23,13 @@ Get the latest installers from the [Releases page](https://github.com/Adam-410/m
 | Platform | Version | Download | Release Notes |
 | --- | --- | --- | --- |
 | **Windows Desktop (64-bit, Stable)** | `v1.9.7` | [`media-launcher_1.9.7_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.7/media-launcher_1.9.7_x64-setup.exe) | [v1.9.7 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.7) |
-| **Windows Desktop (Beta, 64-bit)** | `v1.9.8-beta.5` | [`media-launcher_1.9.8-beta.5_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.8-beta.5/media-launcher_1.9.8-beta.5_x64-setup.exe) | [v1.9.8-beta.5 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.8-beta.5) |
+| **Windows Desktop (Beta, 64-bit)** | `v1.9.8-beta.8` | [`media-launcher_1.9.8-beta.8_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.8-beta.8/media-launcher_1.9.8-beta.8_x64-setup.exe) | [v1.9.8-beta.8 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.8-beta.8) |
 | **Android Companion (Stable, ARM64)** | `v0.2.4` | [`media-launcher_0.2.4_arm64.apk`](https://github.com/Adam-410/media-launcher-releases/releases/download/android-v0.2.4/media-launcher_0.2.4_arm64.apk) | [android-v0.2.4 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.2.4) |
+| **Android Companion (Beta, ARM64)** | `v0.2.6-beta.2` | [`media-launcher_0.2.6-beta.2_arm64.apk`](https://github.com/Adam-410/media-launcher-releases/releases/download/android-v0.2.6-beta.2/media-launcher_0.2.6-beta.2_arm64.apk) | [android-v0.2.6-beta.2 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.2.6-beta.2) |
 
 ### Windows Desktop Setup
 
-1. Download [`media-launcher_1.9.8-beta.5_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.8-beta.5/media-launcher_1.9.8-beta.5_x64-setup.exe) (or [`v1.9.7`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.7/media-launcher_1.9.7_x64-setup.exe) for the latest stable build) and run the installer.
+1. Download [`media-launcher_1.9.8-beta.8_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.8-beta.8/media-launcher_1.9.8-beta.8_x64-setup.exe) (or [`v1.9.7`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.7/media-launcher_1.9.7_x64-setup.exe) for the latest stable build) and run the installer.
 2. Launch **Media Launcher** and add your movie, series, or anime folders in **Settings → Library**.
 3. Wait for the initial scan and metadata match to finish, then click any title to view details or start watching.
 
@@ -74,7 +76,7 @@ Get the latest installers from the [Releases page](https://github.com/Adam-410/m
 
 ### Themes, Accessibility & Gamepad Support
 
-- **8 curated color themes**: Switch between dark and light palettes (**Quiet Cinema**, **Dark OLED**, **Pink Neon**, **Cool Cinema Blue**, **Paper Emerald**, **Paper Blue**, **Paper Rose**, and **High Contrast Light**), keeping video player overlays cinema-dark.
+- **4 unified Dark & Light theme families**: Switch between **Dark** and **Light** modes across **Atmospheric Glass** (default), **Obsidian Emerald**, **Neon Rose**, and **High Contrast**, keeping video player overlays cinema-dark.
 - **Adjustable text size & density**: Choose from 4 text scale sizes (`Small`, `Medium`, `Large`, `Extra Large`) without layout overflow.
 - **Controller & D-pad ready**: Navigate menus, scrub timelines (±10s), and control playback with PlayStation, Xbox, or generic USB/Bluetooth gamepads, complete with matching button prompts and 4-step stick calibration.
 
