@@ -3,9 +3,10 @@
 Local media library manager, private network streaming hub, and player launcher with automated metadata, artwork, and an Android Companion app.
 
 [![Desktop Release](https://img.shields.io/badge/Desktop-v1.9.8-green.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.8)
-[![Android Companion](https://img.shields.io/badge/Android-v0.3.0-green.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.3.0)
+[![Desktop Beta](https://img.shields.io/badge/Desktop%20Beta-v1.9.9--beta.1-blueviolet.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.9-beta.1)
+[![Android Companion](https://img.shields.io/badge/Android-v0.3.1-green.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.3.1)
 [![Windows](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-blue.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.8)
-[![Android](https://img.shields.io/badge/Platform-Android%208.0%2B%20ARM64-green.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.3.0)
+[![Android](https://img.shields.io/badge/Platform-Android%208.0%2B%20ARM64-green.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.3.1)
 
 ---
 
@@ -22,17 +23,18 @@ Get the latest installers from the [Releases page](https://github.com/Adam-410/m
 | Platform | Version | Download | Release Notes |
 | --- | --- | --- | --- |
 | **Windows Desktop (64-bit, Stable)** | `v1.9.8` | [`media-launcher_1.9.8_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.8/media-launcher_1.9.8_x64-setup.exe) | [v1.9.8 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.8) |
-| **Android Companion (Stable, ARM64)** | `v0.3.0` | [`media-launcher_0.3.0_arm64.apk`](https://github.com/Adam-410/media-launcher-releases/releases/download/android-v0.3.0/media-launcher_0.3.0_arm64.apk) | [android-v0.3.0 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.3.0) |
+| **Windows Desktop (Beta, 64-bit)** | `v1.9.9-beta.1` | [`media-launcher_1.9.9-beta.1_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.9-beta.1/media-launcher_1.9.9-beta.1_x64-setup.exe) | [v1.9.9-beta.1 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.9-beta.1) |
+| **Android Companion (Stable, ARM64)** | `v0.3.1` | [`media-launcher_0.3.1_arm64.apk`](https://github.com/Adam-410/media-launcher-releases/releases/download/android-v0.3.1/media-launcher_0.3.1_arm64.apk) | [android-v0.3.1 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.3.1) |
 
 ### Windows Desktop Setup
 
-1. Download [`media-launcher_1.9.8_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.8/media-launcher_1.9.8_x64-setup.exe) and run the installer.
+1. Download [`media-launcher_1.9.8_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.8/media-launcher_1.9.8_x64-setup.exe) (or [`v1.9.9-beta.1`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.9-beta.1/media-launcher_1.9.9-beta.1_x64-setup.exe) for the latest beta) and run the installer.
 2. Launch **Media Launcher** and add your movie, series, or anime folders in **Settings → Library**.
 3. Wait for the initial scan and metadata match to finish, then click any title to view details or start watching.
 
 ### Android Companion Setup & Pairing
 
-1. Download [`media-launcher_0.3.0_arm64.apk`](https://github.com/Adam-410/media-launcher-releases/releases/download/android-v0.3.0/media-launcher_0.3.0_arm64.apk) on your Android 8.0+ (ARM64) phone or tablet and install it (allow **Install unknown apps** when prompted).
+1. Download [`media-launcher_0.3.1_arm64.apk`](https://github.com/Adam-410/media-launcher-releases/releases/download/android-v0.3.1/media-launcher_0.3.1_arm64.apk) on your Android 8.0+ (ARM64) phone or tablet and install it (allow **Install unknown apps** when prompted).
 2. On your Windows PC, open **Settings → Sharing** and turn on library hosting.
 3. On Android, tap **Scan QR code** to scan the **Pair with QR code** display on your PC—or pick an unpaired PC from nearby hosts and enter the temporary 6-digit numeric code.
 
@@ -50,9 +52,9 @@ Get the latest installers from the [Releases page](https://github.com/Adam-410/m
 ### Android Mobile Companion & Remote Control
 
 - **Safe, read-only companion**: Browse and stream your desktop library from your phone or tablet with zero risk of accidentally editing metadata or altering files on your PC.
-- **Two modes in one app**: Switch anytime between **Streaming Mode** (watch directly on your Android screen with on-device Continue Watching history) and **Remote Mode** (control Host PC playback—including fullscreen toggling—from the couch with live-synced Host Continue Watching history, progress updates, and player selection from **Settings → Playback** or the Library **Remote** toggle).
-- **Per-device access controls & two-way unpair**: Choose whether each paired device can **Allow streaming**, **Allow remote control**, or both in **Settings → Host Connection**—changes and unpair actions synchronize immediately in both directions between Android and your Host PC.
-- **Built-in mobile player**: Hardware-accelerated playback with Clear frosted-glass HUD, quick **Video display**, **Quality**, and **Lock screen** top-bar buttons, **Next episode** transport control, live seek-delta previews, clickable `-MM:SS` remaining-time toggle, episode previews, side vertical swipe gestures for volume and brightness, incremental ±5s double-tap seeking, audio and subtitle track selection (including custom fonts for anime subtitles and explicit **Off** preference), **Timing & Style** subtitle sync (`±5000ms`) and live size preview (`75%–150%`), and a live reconnect countdown banner if Wi-Fi drops briefly.
+- **Two modes in one app**: Switch anytime between **Streaming Mode** (watch directly on your Android screen with on-device Continue Watching history) and **Remote Mode** (control Host PC playback—including fullscreen toggling and clear **Stop remote playback** controls—from the couch with live-synced Host Continue Watching history, inline host switching, and player selection from **Settings → Playback** or the Library **Remote** toggle).
+- **Per-device access controls & two-way unpair**: Choose whether each paired device can **Allow streaming**, **Allow remote control**, or both in **Settings → Host Connection**—changes, host watch-history cleanup, and unpair actions synchronize immediately in both directions between Android and your Host PC.
+- **Built-in mobile player**: Hardware-accelerated playback with Clear frosted-glass HUD, quick **Video display**, **Quality**, and **Lock screen** top-bar buttons, two-finger pinch-to-zoom display switching (**Fit**, **Fill**, **Stretch**), **Previous** and **Next episode** transport controls, auto-rotation that holds orientation while locked, live seek-delta previews, clickable `-MM:SS` remaining-time toggle, episode previews, side vertical swipe gestures for volume and brightness, incremental ±5s double-tap seeking, audio and subtitle track selection (including custom fonts for anime subtitles and explicit **Off** preference), **Timing & Style** subtitle sync (`±5000ms`) and live size preview (`75%–150%`), friendly plain-English error popups, and a live reconnect countdown banner if Wi-Fi drops briefly.
 
 ### Local Network Sharing & Streaming
 
@@ -68,7 +70,7 @@ Get the latest installers from the [Releases page](https://github.com/Adam-410/m
 
 ### Video Playback
 
-- **Built-in & external players (Windows)**: Enjoy a hardware-accelerated **In-App Player** (`libmpv`) with a cinema-dark floating frosted-glass top bar, clustered bottom-dock controls, grouped **Player settings** beside audio, subtitle, and quality menus, auto-hiding controls, silent playback/volume/track shortcuts with a corner skip indicator, buffering indicator, ±5s/±10s/±30s jumps, clickable remaining-time (`-MM:SS`) toggle, on-screen audio/subtitle switch notices, sync sliders, and automatic next-episode countdown—or launch locally or via synced **Remote mode player** in **VLC**, **MPC-HC**, **System default**, or a **Custom executable** from **Settings → Playback**.
+- **Built-in & external players (Windows)**: Enjoy a hardware-accelerated **In-App Player** (`libmpv`) with a cinema-dark floating frosted-glass top bar, clustered bottom-dock controls, **Previous** and **Next episode** navigation alongside chapters (Beta), grouped **Player settings** beside audio, subtitle, and quality menus, auto-hiding controls, silent playback/volume/track shortcuts with a corner skip indicator, buffering indicator, ±5s/±10s/±30s jumps, clickable remaining-time (`-MM:SS`) toggle, on-screen audio/subtitle switch notices, sync sliders with inline reset, single-window tray restoration, and automatic next-episode countdown—or launch locally or via synced **Remote mode player** in **VLC**, **MPC-HC**, **System default**, or a **Custom executable** from **Settings → Playback**.
 - **Seamless watch history**: Continuous progress tracking remembers your exact timestamp across built-in and external players so Continue Watching stays accurate.
 
 ### Themes, Accessibility & Gamepad Support
