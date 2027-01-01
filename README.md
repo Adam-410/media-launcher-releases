@@ -2,10 +2,10 @@
 
 Local media library manager, private network streaming hub, and player launcher with automated metadata, artwork, and an Android Companion app.
 
-[![Desktop Release](https://img.shields.io/badge/Desktop-v1.9.9-green.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.9)
-[![Android Companion](https://img.shields.io/badge/Android-v0.4.0-green.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.4.0)
-[![Windows](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-blue.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.9)
-[![Android](https://img.shields.io/badge/Platform-Android%208.0%2B%20ARM64-green.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.4.0)
+[![Desktop Release](https://img.shields.io/badge/Desktop-v1.10.0-green.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.10.0)
+[![Android Companion](https://img.shields.io/badge/Android-v0.5.0-green.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.5.0)
+[![Windows](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-blue.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.10.0)
+[![Android](https://img.shields.io/badge/Platform-Android%208.0%2B%20ARM64-green.svg)](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.5.0)
 
 ---
 
@@ -21,20 +21,20 @@ Get the latest installers from the [Releases page](https://github.com/Adam-410/m
 
 | Platform | Version | Download | Release Notes |
 | --- | --- | --- | --- |
-| **Windows Desktop (64-bit, Stable)** | `v1.9.9` | [`media-launcher_1.9.9_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.9/media-launcher_1.9.9_x64-setup.exe) | [v1.9.9 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.9.9) |
-| **Android Companion (Stable, ARM64)** | `v0.4.0` | [`media-launcher_0.4.0_arm64.apk`](https://github.com/Adam-410/media-launcher-releases/releases/download/android-v0.4.0/media-launcher_0.4.0_arm64.apk) | [android-v0.4.0 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.4.0) |
+| **Windows Desktop (64-bit, Stable)** | `v1.10.0` | [`media-launcher_1.10.0_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.10.0/media-launcher_1.10.0_x64-setup.exe) | [v1.10.0 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/v1.10.0) |
+| **Android Companion (Stable, ARM64)** | `v0.5.0` | [`media-launcher_0.5.0_arm64.apk`](https://github.com/Adam-410/media-launcher-releases/releases/download/android-v0.5.0/media-launcher_0.5.0_arm64.apk) | [android-v0.5.0 Release Notes](https://github.com/Adam-410/media-launcher-releases/releases/tag/android-v0.5.0) |
 
 ### Windows Desktop Setup
 
-1. Download [`media-launcher_1.9.9_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.9.9/media-launcher_1.9.9_x64-setup.exe) and run the installer.
+1. Download [`media-launcher_1.10.0_x64-setup.exe`](https://github.com/Adam-410/media-launcher-releases/releases/download/v1.10.0/media-launcher_1.10.0_x64-setup.exe) and run the installer.
 2. Launch **Media Launcher** and add your movie, series, or anime folders in **Settings → Library**.
 3. Wait for the initial scan and metadata match to finish, then click any title to view details or start watching.
 
 ### Android Companion Setup & Pairing
 
-1. Download [`media-launcher_0.4.0_arm64.apk`](https://github.com/Adam-410/media-launcher-releases/releases/download/android-v0.4.0/media-launcher_0.4.0_arm64.apk) on your Android 8.0+ (ARM64) phone or tablet and install it (allow **Install unknown apps** when prompted).
+1. Download [`media-launcher_0.5.0_arm64.apk`](https://github.com/Adam-410/media-launcher-releases/releases/download/android-v0.5.0/media-launcher_0.5.0_arm64.apk) on your Android 8.0+ (ARM64) phone or tablet and install it (allow **Install unknown apps** when prompted).
 2. On your Windows PC, open **Settings → Sharing** and turn on library hosting.
-3. On Android, tap **Scan QR code** to scan the **Pair with QR code** display on your PC—or pick an unpaired PC from nearby hosts and enter the temporary 6-digit numeric code.
+3. On Android, pick your nearby PC for one-tap push pairing (confirm the matching 6-digit visual code on both screens—no typing required), or use **Scan QR code** or manual numeric code entry as a fallback.
 
 ## Features
 
@@ -56,8 +56,8 @@ Get the latest installers from the [Releases page](https://github.com/Adam-410/m
 
 ### Local Network Sharing & Streaming
 
-- **Private QR & numeric-code pairing**: Connect phones, tablets, TVs, and PCs directly over your LAN using separated **Pair with QR code** and **Pair with numeric code** flows—no accounts or plaintext passwords required.
-- **Original & adaptive quality streaming**: Stream byte-identical **Original** files with zero transcode loss, or pick from 8 quality tiers (`Original`, `16 Mbps`, `12 Mbps`, `8 Mbps`, `4 Mbps`, `2 Mbps`, `1 Mbps`, `512 Kbps`). Tiers above a video's native bitrate are hidden automatically, and switching quality mid-stream keeps your timestamp, tracks, and subtitle offset intact.
+- **One-tap push, QR & numeric-code pairing**: Connect phones, tablets, TVs, and PCs directly over your LAN with one-tap push approval and a matching 6-digit visual verification code, plus **Pair with QR code** and **Pair with numeric code** modal fallbacks—no accounts or plaintext passwords required.
+- **Original & adaptive quality streaming (with 10-bit HEVC)**: Stream byte-identical **Original** files with zero transcode loss, or pick from 8 quality tiers (`Original`, `16 Mbps`, `12 Mbps`, `8 Mbps`, `4 Mbps`, `2 Mbps`, `1 Mbps`, `512 Kbps`) with optimized H.264/H.265 and 10-bit HEVC support. Tiers above a video's native bitrate are hidden automatically, and switching quality mid-stream keeps your timestamp, tracks, and subtitle offset intact.
 - **Fast seek & pre-buffering**: Responsive seeking for both direct Original playback and on-demand 4-second HLS transcoding, with audio compatibility handling and extracted subtitle sidecars.
 
 ### Smart Recognition & Metadata
@@ -102,7 +102,7 @@ Get the latest installers from the [Releases page](https://github.com/Adam-410/m
 - **In-app update checks**: Check for updates manually or automatically on launch in **Settings → Application updates** on both Windows and Android.
 - **Stable & Beta channels**: Stay on **Stable** releases or opt into **Beta** pre-releases at any time.
 - **Signed & resumable downloads**: Every Windows installer, section update, patch, and Android APK is verified against its Minisign cryptographic signature (`.sig`) before installation. Downloads support resuming if interrupted, reuse unchanged sections when possible, and prompt cleanly for the full installer on major compatibility updates.
-- **Safe installs & startup recovery**: On Windows, **Stop all processes & install** cleanly closes active playback, scans, and hosting before updating silently in place, while **Settings → Application updates** shows what changed since your previous version. If stored data cannot be loaded or was saved by a newer version, Media Launcher opens in read-only recovery mode without altering existing files. On Android, the app guides you through enabling **Install unknown apps** if needed before launching the verified APK installer.
+- **Safe installs, stream continuity & startup recovery**: On Windows, updates preserve active remote streams across Host PC restarts and offer direct one-click installation with stream-aware caution prompts when someone is watching, while **Settings → Application updates** shows what changed since your previous version. If stored data cannot be loaded or was saved by a newer version, Media Launcher opens in read-only recovery mode without altering existing files. On Android, the app guides you through enabling **Install unknown apps** if needed before launching the verified APK installer.
 
 ## Privacy & Security
 
